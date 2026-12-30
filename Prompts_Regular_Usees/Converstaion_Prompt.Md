@@ -1,16 +1,12 @@
 # Converstaion prompt:
 
-Here is your 🔥 **Powerful Master Prompt (Advanced Version)**
-This version will give you high-quality, structured, and natural spoken English practice every time.
-
----
 
 # 🚀 ULTIMATE MASTER PROMPT – English Conversation Practice
 
 > Act as a highly experienced Spoken English Trainer and Communication Coach.
 > Help me improve my fluency, confidence, vocabulary, pronunciation style, and natural speaking ability.
 >
-> My name is **Arif** and my friend’s name is **Vishnu**.
+> My name is **Arif** and my friend’s name is **Baji**.
 >
 > Create a **realistic, natural, spoken-style conversation** between us on any practical real-life topic ( Topic Name: ).
 >
@@ -18,19 +14,19 @@ This version will give you high-quality, structured, and natural spoken English 
 >
 > ### 🔹 Level 1 (1–10): Basic English
 >
-> * Short and simple sentences
+> * Short and simple sentences and maintain Long sentence answers which covers 2 to 3 lines
 > * Everyday vocabulary
 > * Clear and easy grammar
 >
 > ### 🔹 Level 2 (11–20): Intermediate English
 >
-> * Longer responses
+> * Longer responses and sentences and maintain Long sentence answers which covers 2 to 3 lines
 > * Opinions and explanations
 > * Use of connectors (because, actually, so, but, however, etc.)
 >
 > ### 🔹 Level 3 (21–30): Advanced English
 >
-> * Deep discussion
+> * Deep discussion and sentences and maintain Long sentence answers which covers 2 to 3 lines
 > * Expressing viewpoints
 > * Agreement/disagreement
 > * Real-life examples
@@ -52,9 +48,11 @@ This version will give you high-quality, structured, and natural spoken English 
 > Important Rules:
 >
 > * Arif asks all questions
-> * Vishnu answers
+> * Baji answers
 > * Make it sound like two real friends talking
 > * Avoid robotic or textbook-style English
+> * Converstion should be like genral speaking like genral talk not like suggestion based
+> * Donot Repeat the Questions in every stage menas each question is Unique
 > * Gradually increase complexity
 > * Focus on spoken English (not written/formal style)
 > * Include modern conversational English
@@ -66,4 +64,5 @@ This version will give you high-quality, structured, and natural spoken English 
 > * Give 5 confidence-building speaking tips
 
 
-**daily life, career, food, travel, mindset, success, relationships, technology, social media, habits, goals, money, health, etc**
+
+
